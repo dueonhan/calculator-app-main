@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./src/css/styles.css" />
+    <script src="./src/js/index.js" defer></script>
+    <title>Frontend Mentor | Calculator app</title>
+  </head>
+  <body>
+    <div class="car-container thema-1">
+      <div class="container">
+        <div class="header">
+          <div class="icon">Cals</div>
+          <div class="modes-1">
+            <div class="mode-numbers">
+              <span class="mode-btn" data-mode="1" data-theme="1">1</span>
+              <span class="mode-btn" data-mode="2" data-theme="1">2</span>
+              <span class="mode-btn" data-mode="3" data-theme="1">3</span>
+            </div>
+            <div class="mode-label">
+              <span class="label">THEMA-1</span>
+              <span class="round">
+                <span class="round-circle"></span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="showing">
+          <div class="display"></div>
+        </div>
+
+        <div class="cal-performanaces tema-1">
+          <button class="btn" value="7" onclick="btnClick(7)">7</button>
+          <button class="btn" value="8" onclick="btnClick(8)">8</button>
+          <button class="btn" value="9" onclick="btnClick(9)">9</button>
+          <button class="btn" value="del" onclick="removeBtn()">DEL</button>
+          <button class="btn" value="4" onclick="btnClick(4)">4</button>
+          <button class="btn" value="5" onclick="btnClick(5)">5</button>
+          <button class="btn" value="6" onclick="btnClick(6)">6</button>
+          <button class="btn" value="+" onclick="btnClick('+')">+</button>
+          <button class="btn" value="1" onclick="btnClick(1)">1</button>
+          <button class="btn" value="2" onclick="btnClick(2)">2</button>
+          <button class="btn" value="3" onclick="btnClick(3)">3</button>
+          <button class="btn" value="-" onclick="btnClick('-')">-</button>
+          <button class="btn" value="." onclick="btnClick('.')">.</button>
+          <button class="btn" value="0" onclick="btnClick('0')">0</button>
+          <button class="btn" value="/" onclick="btnClick('/')">/</button>
+          <button class="btn" value="*" onclick="btnClick('*')">*</button>
+          <div class="space">
+            <button class="btn-last" value="reset" onclick="resetBtn()">
+              RESET
+            </button>
+            <button class="btn-last" value="=" onclick="resultBtn()">=</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="attribution">
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+          >Frontend Mentor</a
+        >. Coded by <a href="#">Dueon Han</a>.
+      </div>
+    </div>
+
+    <div class="car-container thema-2">
+      <div class="container-2">
+        <div class="header-2">
+          <div class="icon-2">cals</div>
+          <div class="modes-2">
+            <div class="mode-numbers">
+              <span class="mode-btn" data-mode="1" data-theme="2">1</span>
+              <span class="mode-btn" data-mode="2" data-theme="2">2</span>
+              <span class="mode-btn" data-mode="3" data-theme="2">3</span>
+            </div>
+            <div class="mode-label">
+              <span class="label">THEMA-2</span>
+              <span class="round">
+                <span class="round-circle"></span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="showing-2">
+          <div class="display-2"></div>
+        </div>
+
+        <div class="cal-performanaces-2">
+          <button class="btn-2" value="7" onclick="btnClick2(7)">7</button>
+          <button class="btn-2" value="8" onclick="btnClick2(8)">8</button>
+          <button class="btn-2" value="9" onclick="btnClick2(9)">9</button>
+          <button class="btn-2" value="del" onclick="removeBtn2()">DEL</button>
+          <button class="btn-2" value="4" onclick="btnClick2(4)">4</button>
+          <button class="btn-2" value="5" onclick="btnClick2(5)">5</button>
+          <button class="btn-2" value="6" onclick="btnClick2(6)">6</button>
+          <button class="btn-2" value="+" onclick="btnClick2('+')">+</button>
+          <button class="btn-2" value="1" onclick="btnClick2(1)">1</button>
+          <button class="btn-2" value="2" onclick="btnClick2(2)">2</button>
+          <button class="btn-2" value="3" onclick="btnClick2(3)">3</button>
+          <button class="btn-2" value="-" onclick="btnClick2('-')">-</button>
+          <button class="btn-2" value="." onclick="btnClick2('.')">.</button>
+          <button class="btn-2" value="0" onclick="btnClick2('0')">0</button>
+          <button class="btn-2" value="/" onclick="btnClick2('/')">/</button>
+          <button class="btn-2" value="*" onclick="btnClick2('*')">*</button>
+          <div class="space-2">
+            <button class="btn-last-2" value="reset" onclick="resetBtn2()">
+              RESET
+            </button>
+            <button class="btn-last-2" value="=" onclick="resultBtn2()">
+              =
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="attribution">
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+          >Frontend Mentor</a
+        >. Coded by <a href="#">Dueon Han</a>.
+      </div>
+    </div>
+
+    <div class="car-container thema-3">
+      <div class="container-3">
+        <div class="header-3">
+          <div class="icon-3">Cals</div>
+          <div class="modes-3">
+            <div class="mode-numbers">
+              <span class="mode-btn" data-mode="1" data-theme="3">1</span>
+              <span class="mode-btn" data-mode="2" data-theme="3">2</span>
+              <span class="mode-btn" data-mode="3" data-theme="3">3</span>
+            </div>
+            <div class="mode-label">
+              <span class="label">THEMA-3</span>
+              <span class="round">
+                <span class="round-circle"></span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="showing-3">
+          <div class="display-3"></div>
+        </div>
+
+        <div class="cal-performanaces-3">
+          <button class="btn-3" value="7" onclick="btnClick3(7)">7</button>
+          <button class="btn-3" value="8" onclick="btnClick3(8)">8</button>
+          <button class="btn-3" value="9" onclick="btnClick3(9)">9</button>
+          <button class="btn-3" value="del" onclick="removeBtn3()">DEL</button>
+          <button class="btn-3" value="4" onclick="btnClick3(4)">4</button>
+          <button class="btn-3" value="5" onclick="btnClick3(5)">5</button>
+          <button class="btn-3" value="6" onclick="btnClick3(6)">6</button>
+          <button class="btn-3" value="+" onclick="btnClick3('+')">+</button>
+          <button class="btn-3" value="1" onclick="btnClick3(1)">1</button>
+          <button class="btn-3" value="2" onclick="btnClick3(2)">2</button>
+          <button class="btn-3" value="3" onclick="btnClick3(3)">3</button>
+          <button class="btn-3" value="-" onclick="btnClick3('-')">-</button>
+          <button class="btn-3" value="." onclick="btnClick3('.')">.</button>
+          <button class="btn-3" value="0" onclick="btnClick3('0')">0</button>
+          <button class="btn-3" value="/" onclick="btnClick3('/')">/</button>
+          <button class="btn-3" value="*" onclick="btnClick3('*')">*</button>
+          <div class="space-3">
+            <button class="btn-last-3" value="reset" onclick="resetBtn3()">
+              RESET
+            </button>
+            <button class="btn-last-3" value="=" onclick="resultBtn3()">
+              =
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="attribution">
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+          >Frontend Mentor</a
+        >. Coded by <a href="#">Dueon Han</a>.
+      </div>
+    </div>
+  </body>
+</html>

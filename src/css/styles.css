@@ -1,0 +1,587 @@
+/*Basic CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  position: relative;
+  font-family: sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  background-color: #fff;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+input,
+textarea,
+select {
+  font: inherit;
+  border: none;
+  outline: none;
+  background: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/*set end */
+
+/* cal-performanaces start */
+.car-container {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  border: 1px solid #ccc;
+  background-color: hsl(222, 26%, 31%);
+  overflow: hidden;
+}
+
+.container {
+  position: absolute;
+  top: 33%;
+  left: 50%;
+  width: 50%;
+  height: 60%;
+  transform: translate(-50%, -50%);
+}
+
+/*header */
+.header {
+  width: 100%;
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px;
+}
+
+.icon {
+  color: white;
+  font-weight: bold;
+  font-size: 32px;
+}
+
+.modes-1 {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-right: 10px;
+}
+
+.modes-1 .mode-numbers {
+  display: flex;
+  font-size: 16px;
+}
+
+.modes-1 .mode-btn {
+  cursor: pointer;
+  font-weight: bold;
+  padding: 8px;
+}
+
+.modes-1 .round {
+  position: relative;
+  width: 60px;
+  height: 20px;
+  background-color: hsl(224, 36%, 15%);
+  border-radius: 10px;
+}
+
+.modes-1 .round-circle {
+  position: absolute;
+  top: 50%;
+  left: 15%;
+  transform: translate(-50%, -50%);
+  width: 15px;
+  height: 15px;
+  background-color: hsl(6, 63%, 50%);
+  border-radius: 50%;
+  z-index: 4;
+  transition: left 0.3s ease;
+}
+
+.mode-label {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/*showing section*/
+.showing {
+  width: 100%;
+  background-color: hsl(224, 36%, 15%);
+  height: 70px;
+  margin: 10px;
+  border-radius: 5px;
+}
+
+.display {
+  width: 100%;
+  height: 100%;
+  color: white;
+  font-size: 32px;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  box-sizing: border-box;
+  padding-right: 20px;
+}
+
+.cal-performanaces {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  gap: 10px;
+  margin: 10px;
+  padding: 20px;
+  background-color: hsl(224, 36%, 15%);
+  border-radius: 5px;
+}
+
+.btn {
+  width: calc(25% - 10px);
+  height: 50px;
+  background-color: rgb(227, 222, 208);
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  font-size: 32px;
+}
+
+.btn:nth-child(4) {
+  background-color: hsl(225, 21%, 49%);
+  color: white;
+}
+
+.space {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-last {
+  width: calc(50% - 10px);
+  height: 50px;
+  background-color: hsl(225, 21%, 49%);
+  color: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-sizing: border-box;
+  font-size: 32px;
+}
+
+.btn-last:nth-child(2) {
+  width: calc(50% - 10px);
+  height: 50px;
+  background-color: hsl(6, 63%, 50%);
+  color: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+/* first thema end */
+
+/*.second thema start */
+
+/* cal-performanaces start */
+.thema-2 {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  border: 1px solid #ccc;
+  background-color: hsl(0, 0%, 93%);
+  overflow: hidden;
+}
+
+.container-2 {
+  position: absolute;
+  top: 33%;
+  left: 50%;
+  width: 50%;
+  height: 60%;
+  transform: translate(-50%, -50%);
+}
+
+/*header */
+.header-2 {
+  width: 100%;
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px;
+}
+
+.icon-2 {
+  color: hsl(60, 10%, 19%);
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.modes-2 {
+  color: hsl(60, 10%, 19%);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-right: 10px;
+}
+
+.thema-2 .mode-numbers {
+  display: flex;
+  font-size: 16px;
+}
+
+.thema-2 .mode-btn {
+  cursor: pointer;
+  font-weight: bold;
+  padding: 8px;
+}
+
+.thema-2 .mode-label {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.thema-2 .round {
+  position: relative;
+  width: 60px;
+  height: 20px;
+  background-color: hsl(0, 5%, 81%);
+  border-radius: 10px;
+}
+
+.thema-2 .round-circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 15px;
+  height: 15px;
+  background-color: hsl(25, 98%, 40%);
+  border-radius: 50%;
+  z-index: 4;
+  transition: left 0.3s ease;
+}
+
+/*showing section*/
+.showing-2 {
+  width: 100%;
+  background-color: hsl(0, 0%, 90%);
+  height: 70px;
+  margin: 10px;
+  border-radius: 5px;
+}
+
+.display-2 {
+  width: 100%;
+  height: 100%;
+  color: hsl(221, 14%, 31%);
+  font-size: 32px;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  box-sizing: border-box;
+  padding-right: 20px;
+}
+
+.cal-performanaces-2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  gap: 10px;
+  margin: 10px;
+  padding: 20px;
+  background-color: hsl(0, 5%, 81%);
+  border-radius: 5px;
+}
+
+.btn-2 {
+  width: calc(25% - 10px);
+  height: 50px;
+  background-color: hsl(0, 0%, 90%);
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  font-size: 32px;
+}
+
+.btn-2:nth-child(4) {
+  background-color: hsl(185, 42%, 37%);
+  color: white;
+}
+
+.space-2 {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  gap: 10px;
+}
+
+.btn-last-2 {
+  width: calc(50% - 10px);
+  height: 50px;
+  background-color: hsl(185, 42%, 37%);
+  color: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-sizing: border-box;
+  font-size: 32px;
+}
+
+.btn-last-2:nth-child(2) {
+  width: calc(50% - 10px);
+  height: 50px;
+  background-color: hsl(25, 98%, 40%);
+  color: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+/*second thema end */
+
+/* third thema start*/
+
+.thema-3 {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  border: 1px solid #ccc;
+  background-color: hsl(268, 75%, 9%);
+  overflow: hidden;
+  font-size: 32px;
+}
+
+.container-3 {
+  position: absolute;
+  top: 33%;
+  left: 50%;
+  width: 50%;
+  height: 60%;
+  transform: translate(-50%, -50%);
+}
+
+/*header */
+.header-3 {
+  width: 100%;
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px;
+}
+
+.icon-3 {
+  color: hsl(52, 100%, 62%);
+  font-weight: bold;
+}
+
+.modes-3 {
+  color: hsl(52, 100%, 62%);
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-right: 10px;
+}
+
+.modes-3 .mode-numbers {
+  display: flex;
+  font-size: 16px;
+}
+
+.modes-3 .mode-btn {
+  cursor: pointer;
+  font-weight: bold;
+  padding: 8px;
+}
+
+.modes-3 .mode-label {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.modes-3 .round {
+  position: relative;
+  width: 60px;
+  height: 20px;
+  background-color: hsl(268, 71%, 12%);
+  border-radius: 10px;
+}
+
+.modes-3 .round-circle {
+  position: absolute;
+  top: 50%;
+  left: 85%;
+  transform: translate(-50%, -50%);
+  width: 15px;
+  height: 15px;
+  background-color: hsl(176, 100%, 44%);
+  border-radius: 50%;
+  z-index: 4;
+  transition: left 0.3s ease;
+}
+
+/*showing section*/
+.showing-3 {
+  width: 100%;
+  background-color: hsl(268, 71%, 12%);
+  height: 70px;
+  margin: 10px;
+  border-radius: 5px;
+  font-size: 36px;
+}
+
+.display-3 {
+  width: 100%;
+  height: 100%;
+  color: hsl(52, 100%, 62%);
+  font-size: 1.5rem;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  box-sizing: border-box;
+  padding-right: 20px;
+  font-size: 36px;
+}
+
+.cal-performanaces-3 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  gap: 10px;
+  margin: 10px;
+  padding: 20px;
+  background-color: hsl(268, 71%, 12%);
+  border-radius: 5px;
+}
+
+.btn-3 {
+  width: calc(25% - 10px);
+  height: 50px;
+  background-color: hsl(268, 47%, 21%);
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  font-size: 1.5rem;
+  color: hsl(52, 100%, 62%);
+  font-size: 36px;
+}
+
+.btn-3:nth-child(4) {
+  background-color: hsl(281, 89%, 26%);
+  color: hsl(0, 100%, 100%);
+}
+
+.space-3 {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-last-3 {
+  width: calc(50% - 10px);
+  height: 50px;
+  background-color: hsl(281, 89%, 26%);
+  color: hsl(0, 100%, 100%);
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-sizing: border-box;
+  font-size: 36px;
+}
+
+.btn-last-3:nth-child(2) {
+  width: calc(50% - 10px);
+  height: 50px;
+  background-color: hsl(176, 100%, 44%);
+  color: hsl(198, 20%, 13%);
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-sizing: border-box;
+  font-size: 36px;
+}
+
+/* third thema end*/
+
+.attribution {
+  font-size: 11px;
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 11px;
+  text-align: center;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+.thema-1 {
+  display: block;
+}
+
+.thema-2 {
+  display: none;
+}
+
+.thema-3 {
+  display: none;
+}
